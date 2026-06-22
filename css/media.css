@@ -1,0 +1,177 @@
+@media (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+
+    .card img {
+        max-width: 465px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+
+    .menu {
+        gap: 40px;
+    }
+
+    .title {
+        margin-top: 40px;
+        /* margin-bottom: 20px; */
+    }
+
+    .about {
+        gap: 20px;
+    }
+
+    .collection .title {
+        margin-bottom: 20px;
+    }
+
+    .card {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+    }
+
+    .card .content {
+        align-items: center;
+    }
+
+    .card p {
+        max-width: 100%;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 540px;
+    }
+
+    nav {
+        position: relative;
+    }
+
+     .burger {
+        color: #f9f9f9;
+        order: 1;
+        display: block;
+        
+    }
+
+    .burger:focus ~ .menu {
+        left: auto;
+        right: 20px;
+    }
+
+    .menu {
+        position: absolute;
+        top: 100%;
+        background: #2d2d2d;
+        /* right: 20px; */
+        flex-direction: column;
+        min-width: 200px;
+        gap: 0;
+        left: -100%;
+        right: auto;
+        transition: 0.5s;
+    }
+
+    .menu a {
+        line-height: 120%;
+        padding: 20px;
+        display: block;
+    }
+
+    h1 {
+        font-size: 65px;
+        margin-bottom: 50px;
+    }
+
+    header .content {
+        height: auto;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        min-height: 80dvh;
+        gap: 0;
+    }
+
+    .title{
+        font-size: 35px;
+    }
+
+    .about p {
+        font-size: 16px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+    .card h3 {
+        font-size: 25px;
+    }
+
+   .card {
+    margin-bottom: 50px;
+   }
+   footer .menu {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+   }
+
+   footer .container {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+   }
+
+   footer .nav {
+    padding: 20px;
+   }
+}
+
+@media (max-width: 576px) {
+    .container {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 50px;
+        text-align: center;
+        line-height: 1.2;
+    }
+
+    .more, .card a{
+        font-size: 16px;
+        width: auto;
+        height: auto;
+        line-height: 1.2;
+        padding: 10px 20px;
+    }
+
+    .title {
+        font-size: 30px;
+    }
+    /* .card a {
+        font-size: 16px;
+        width: auto;
+        height: auto;
+        line-height: 1.2;
+        padding: 0;
+    } */
+
+    .logo {
+        line-height: 1.2;
+
+    }
+
+
+}
